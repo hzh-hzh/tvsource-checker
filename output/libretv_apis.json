@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T13:46:38.125Z",
-  "count": 35,
+  "updated": "2026-12-14T12:54:40.510Z",
+  "count": 36,
   "apis": [
     {
       "name": "巨量资源",
@@ -129,6 +129,10 @@
     {
       "name": "暴风┃资源",
       "api": "https://bfzy2.tv/api.php/provide/vod"
+    },
+    {
+      "name": "麒麟┃影音",
+      "api": "https://www.qlys.cc/api.php/provide/vod"
     },
     {
       "name": "🥬魔都资源",
