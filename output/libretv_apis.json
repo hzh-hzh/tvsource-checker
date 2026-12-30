@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T07:36:38.463Z",
-  "count": 37,
+  "updated": "2026-12-30T07:05:05.795Z",
+  "count": 38,
   "apis": [
     {
       "name": "巨量资源",
@@ -137,6 +137,10 @@
     {
       "name": "天堂┃弹幕",
       "api": "http://dyttzy5.tv/api.php/provide/vod"
+    },
+    {
+      "name": "DD┃资源",
+      "api": "https://dd.jzcbed.xyz/api.php/provide/vod"
     },
     {
       "name": "🥬魔都资源",
